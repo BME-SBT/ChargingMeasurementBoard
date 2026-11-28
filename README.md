@@ -37,9 +37,9 @@ ChargingMeasurementBoard/
 
 ## Supervisor
 
-| Name | Role | Contact |
-|------|------|---------|
-| _Name_ | _e.g. supervisor, design review_ | _email / GitHub_ |
+| Name | Role | GitHub |
+|------|------|--------|
+| Balázs | Supervisor | [@Blaseus](https://github.com/Blaseus) |
 
 ---
 
