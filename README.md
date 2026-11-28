@@ -1,45 +1,45 @@
 # Charging Measurement Board
 
-> A BME Solar Boat Team töltésmérő panelje (KiCad hardverprojekt).
+> Charging measurement board of the BME Solar Boat Team (KiCad hardware project).
 
-## A projektről
+## About the project
 
-_Rövid leírás a projektről: mi a panel feladata, hol van a hajóban, milyen főbb funkciói vannak._
+_Short description of the project: what the board does, where it sits in the boat, and its main functions._
 
-### Főbb jellemzők
+### Key features
 
-- _Mikrokontroller:_
-- _Tápellátás:_
-- _Mért mennyiségek (pl. töltőáram, kapocsfeszültség):_
-- _Kommunikáció / adatmentés (pl. CAN, USB, microSD):_
-- _Csatlakozók / interfészek:_
+- _Microcontroller:_
+- _Power supply:_
+- _Measured quantities (e.g. charging current, terminal voltage):_
+- _Communication / data logging (e.g. CAN, USB, microSD):_
+- _Connectors / interfaces:_
 
-## Repó felépítése
+## Repository structure
 
 ```
 ChargingMeasurementBoard/
 ├── README.md
-└── ...            # KiCad projekt (.kicad_pro, .kicad_sch, .kicad_pcb)
+└── ...            # KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb)
 ```
 
-## Használat
+## Usage
 
-- KiCad verzió: _(pl. 9.0)_
-- A projekt megnyitása: `ChargingMeasurementBoard.kicad_pro`
-- Gyártási fájlok: a [Releases](../../releases) oldalon
+- KiCad version: _(e.g. 9.0)_
+- Open the project: `ChargingMeasurementBoard.kicad_pro`
+- Manufacturing files: see the [Releases](../../releases) page
 
-## Közreműködők
+## Contributors
 
-| Név | Szerep | GitHub |
-|-----|--------|--------|
-| _Név_ | _pl. kapcsolási rajz, PCB layout_ | _@felhasznalonev_ |
-| _Név_ | _pl. firmware, tesztelés_ | _@felhasznalonev_ |
+| Name | Role | GitHub |
+|------|------|--------|
+| _Name_ | _e.g. schematic, PCB layout_ | _@username_ |
+| _Name_ | _e.g. firmware, testing_ | _@username_ |
 
 ## Supervisor
 
-| Név | Szerep | Elérhetőség |
-|-----|--------|-------------|
-| _Név_ | _pl. témavezető, review_ | _email / GitHub_ |
+| Name | Role | Contact |
+|------|------|---------|
+| _Name_ | _e.g. supervisor, design review_ | _email / GitHub_ |
 
 ---
 
