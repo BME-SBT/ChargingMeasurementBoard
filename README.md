@@ -39,7 +39,7 @@ ChargingMeasurementBoard/
 
 | Name | Role | GitHub |
 |------|------|--------|
-| Balázs | Supervisor | [@Blaseus](https://github.com/Blaseus) |
+| Balázs Finaczy | Supervisor | [@Blaseus](https://github.com/Blaseus) |
 
 ---
 
