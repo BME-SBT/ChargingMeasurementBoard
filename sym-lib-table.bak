@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "own_modules") (type "KiCad") (uri "C:/Users/Acer/Documents/BME/Solar Boat/KiCad/own_modules.kicad_sym") (options "") (descr ""))
+	(lib (name "R05CTE05S-R") (type "KiCad") (uri "C:/Users/Acer/Documents/BME/Solar Boat/KiCad/könyvtárak/R05CTE05S-R/R05CTE05S-R.kicad_sym") (options "") (descr ""))
+	(lib (name "ISO1042DWV") (type "KiCad") (uri "C:/Users/Acer/Documents/BME/Solar Boat/KiCad/könyvtárak/KiCad/ISO1042DWV.kicad_sym") (options "") (descr ""))
+)
